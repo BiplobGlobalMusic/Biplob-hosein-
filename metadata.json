@@ -1,0 +1,6 @@
+{
+  "name": "Nova Browser",
+  "description": "Fast, private, full-featured web browser with multi-tab management, bookmarks, history, ad blocking, download manager, incognito mode, reader mode, and custom search engine support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
